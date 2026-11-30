@@ -3,7 +3,7 @@ Hi, I'm Aditya Chauhan! 👋
 B.Tech CSE student building strong foundations in Linux, Git, and Python.
 
 🎓 About Me
-🏫 B.Tech CSE student at K.R. Mangalam University, Gurugram (Batch 2024–28)
+🏫 B.Tech CSE student at K.R. Mangalam University, Gurugram (Batch 2026-30)
 🌱 Currently learning: Linux shell scripting, Git/GitHub workflows, Python
 🎯 Interested in: AI-ML / Full-Stack Development
 
